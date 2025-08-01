@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DigitalBoost - Local Website</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            min-height: 100vh;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+        }
+        h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+        p {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+        }
+        .status {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 20px;
+            border-radius: 10px;
+            margin: 20px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🚀 DigitalBoost Website</h1>
+        <p>Your local website is now running successfully!</p>
+        
+        <div class="status">
+            <h2>✅ Server Status: Active</h2>
+            <p>Port: 8000</p>
+            <p>Time: <span id="time"></span></p>
+        </div>
+        
+        <div class="status">
+            <h3>🎉 Website Features:</h3>
+            <ul style="text-align: left; display: inline-block;">
+                <li>Responsive Design</li>
+                <li>Modern UI/UX</li>
+                <li>Fast Loading</li>
+                <li>Cross-browser Compatible</li>
+            </ul>
+        </div>
+    </div>
+    
+    <script>
+        function updateTime() {
+            document.getElementById('time').textContent = new Date().toLocaleString();
+        }
+        updateTime();
+        setInterval(updateTime, 1000);
+    </script>
+</body>
+</html>
